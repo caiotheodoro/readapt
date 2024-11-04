@@ -55,7 +55,7 @@ export default function ArchitectureReport() {
                   Data Model
                 </h2>
                 <p className="max-w-[900px]  text-primary md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  The data model consists of two main tables: books and processed_images.
+                  The data model consists of three main tables: books, processedImages, and reinforcementAcessibility.
                 </p>
               </div>
             </div>
