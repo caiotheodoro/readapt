@@ -18,8 +18,8 @@ export function HeroButton({ cta }: HeroButtonProps) {
       <Button className="flex items-center gap-2 text-gray-200 opacity-80 font-medium" onClick={() => router.push('/books')}>
         {cta} <Space className="w-4 h-4" />
       </Button>
-      <Button variant="outline" className="text-gray-200 bg-transparent font-medium" onClick={() => router.push('/architecture')}>
-         <Code className="w-4 h-4" />
+      <Button variant="outline" aria-label="View architecture" className="text-gray-200 bg-transparent font-medium" onClick={() => router.push('/architecture')}>
+         <Code className="w-4 h-4" aria-hidden="true" />
       </Button>
     </motion.div>
   )

@@ -29,7 +29,7 @@ export function CookieConsent() {
         <Card className="w-80 shadow-lg">
         <CardContent className="p-4">
           <p className="text-sm text-muted-foreground mb-4">
-            We use cookies to enhance your experience. By continuing, you agree to our use of cookies and our <Link href="/policies" className="text-sm text-blue-500 hover:text-blue-700 mb-4">policies</Link>.
+            We use cookies to enhance your experience. By continuing, you agree to our use of cookies and our <Link href="/policies" className="text-sm text-blue-500 hover:text-blue-700 underline mb-4">policies</Link>.
           </p>
           <div className="flex flex-col justify-end">
             <Button size="sm" onClick={handleAccept}>Accept</Button>

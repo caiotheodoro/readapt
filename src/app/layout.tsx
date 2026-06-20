@@ -38,5 +38,6 @@ export default async function RootLayout({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
+  // maximumScale removido: travar a escala desabilita o zoom do navegador
+  // e viola o critério WCAG 1.4.4 (Redimensionamento de texto).
 };
