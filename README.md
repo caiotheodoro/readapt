@@ -19,11 +19,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="One page drawn four times, as the four leaves of a folded sheet. From left to right the lines of text get thicker and fewer: twelve thin lines, then eight, then six, then four thick ones. The last leaf is purple." width="880">
+    <img src="docs/assets/hero-light.svg" alt="The same page of text drawn four times, side by side, labelled 100%, 115%, 140% and 160%. From left to right the words get larger and fewer fit on the page. The words on the last page are purple." width="880">
   </picture>
 </p>
 
-<p align="center"><sub>The same page at the reader's four type sizes, <code>normal</code> to <code>extra-large</code>. The drawing shows the direction, not the scale. The real steps are in <a href="#how-the-page-adapts">the table below</a>.</sub></p>
+<p align="center"><sub>The same text at the reader's four type sizes, <code>normal</code> to <code>extra-large</code>, drawn to scale. The scores that pick each size are in <a href="#how-the-page-adapts">the table below</a>.</sub></p>
 
 ## Overview
 

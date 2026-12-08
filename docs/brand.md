@@ -7,10 +7,11 @@ An open book with unequal leaves. The short leaf is the page as it was set. The 
 | Role | Light ground `#ffffff` | Dark ground `#0d1117` |
 |---|---|---|
 | Ink | `#111111` (18.88:1) | `#fffff5` (18.81:1) |
-| Muted | `#666660` | `#9a9a90` |
+| Muted (secondary labels) | `#666660` | `#9a9a90` |
+| Mass (the hero's pages) | `#ecebe0` | `#212830` |
 | Plum purple (the adapted leaf only) | `#862e9c` (7.28:1) | `#cf9cf5` (8.77:1) |
 
-Flat fills only. Purple marks one leaf in the mark and one in the hero and appears nowhere else. Both purples hold 7:1 on their ground, so the lines cut into the purple leaf stay readable. Badges are ink and muted.
+Flat fills only, no background. Large shapes take the mass tone in both themes, and ink or paper is kept for words and labels. Purple marks one leaf in the mark and the words of one page in the hero and appears nowhere else. On the mass tone purple holds 6.08:1 light and 6.89:1 dark. Badges are ink and muted.
 
 ## Mark
 
@@ -23,16 +24,17 @@ Flat fills only. Purple marks one leaf in the mark and one in the hero and appea
 
 ## Hero
 
-`docs/assets/hero-light.svg`, `hero-dark.svg`, 900 x 300. One sheet folded into four leaves of the same size (196 x 216, slope 0.16, 8 between leaves). Neighbours meet in the mark's V.
+`docs/assets/hero-light.svg`, `hero-dark.svg`, 880 x 312. Four upright pages of the same size (152 x 202, 44 apart, text inset 18) on one top edge, each with its size as a label on one baseline under its left edge.
 
-- Left to right the leaves carry 12, 8, 6 and 4 lines, 6, 9, 13 and 19 thick. The last line on each leaf stops halfway.
-- The first three leaves are ink. The fourth is purple. It is also the last one and the one with the thickest lines, so the colour repeats what position and size already say.
-- The four leaves stand for the four type sizes in `src/hooks/useAccessibilitySettings.ts`. Line counts and thicknesses are drawing, not data: the real steps are 100, 115, 140 and 160 percent.
+- Every page sets the same run of words. A word is a bar. At 100% a bar is 7 tall, lines are 15.6 apart, the word space is 5.2 and a word of n letters is 4.6n wide. Each page multiplies all four by its size and breaks lines again, so the drawing is to scale. The first paragraph is 11 words long.
+- The sizes are the book font steps in `src/hooks/useAccessibilitySettings.ts`: 100, 115, 140 and 160 percent.
+- Pages are mass. Words are ink on the first three pages and purple on the fourth. Labels are outlined Satoshi Medium at 26: three muted, the fourth ink.
+- The dark file has the same layout with every bar 10 percent thinner about its own centre line, because light bars on dark read heavier.
 
 ## Accessibility
 
 - The mark in the README header has an empty `alt`, because the name is real text right beside it. The hero has a full sentence.
 - Each flowchart in the README has a numbered step list next to it and carries `accTitle` and `accDescr`.
-- No drawing holds text, and nothing is told by colour alone.
+- The hero's four labels are outlines, not text, so its alt sentence repeats them. Nothing is told by colour alone.
 
 No build step. Mark and hero are static files; edit the paths to change them.
